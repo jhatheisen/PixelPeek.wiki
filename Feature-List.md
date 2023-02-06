@@ -1,6 +1,6 @@
-Photos
-Albums
-Comments
-Tags
-Bonus: Favorites
-Bonus: Follows
+## Photos
+## Albums
+## Comments
+## Tags
+## Bonus: Favorites
+## Bonus: Follows
