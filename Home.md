@@ -1,5 +1,7 @@
 Welcome to the PixelPeek wiki!
 
-Select one of the pages on the right for more information
 
----->
+Here are the links to our Wiki Pages Below:
+
+
+[API Routes](API-Routes)
