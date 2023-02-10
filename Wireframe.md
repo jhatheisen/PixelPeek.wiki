@@ -2,7 +2,7 @@
 
 ![SplashPage_user_logged_out](https://user-images.githubusercontent.com/108918692/218170924-93b21162-5266-4037-889c-e2788ebb0572.png)
 
-## Explore Page User Logged In 
+## Home Page User Logged In 
 
 ![loggedin_explorepage](https://user-images.githubusercontent.com/108918692/218170929-b9266305-b43b-4335-a99b-0613bd966885.png)
 
@@ -20,7 +20,7 @@
 
 ![you_page_user_logged_in](https://user-images.githubusercontent.com/108918692/218170919-39e1775f-7ba9-4473-a9e8-c7575e524bc4.png)
 
-## Explore Page Logged In
+## Home Page Logged In
 
 ![loggedin_explorepage](https://user-images.githubusercontent.com/108918692/218170929-b9266305-b43b-4335-a99b-0613bd966885.png)
 
