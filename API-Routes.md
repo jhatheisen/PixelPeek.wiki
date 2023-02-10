@@ -1,6 +1,3 @@
-
-## API Routes:
-
 ## Photos
 
 ### - Get all photos
