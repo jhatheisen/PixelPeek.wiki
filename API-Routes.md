@@ -169,7 +169,8 @@ Updates and returns an existing photo.
   "title": "DogsAndCats",
   "description": "nice animals",
   "city": "Los Angeles",
-  "state": "California"
+  "state": "California",
+  "country": "USA"
 }
 ```
 
@@ -187,6 +188,7 @@ Updates and returns an existing photo.
   "description": "nice animals",
   "city": "Los Angeles",
   "state": "California",
+  "country": "USA",
   "created_at": "02/02/2023"
 }
 ```
