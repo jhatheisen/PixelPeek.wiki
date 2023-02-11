@@ -57,7 +57,23 @@ Returns the details of a spot specified by its id.
   "city": "Los Angeles",
   "state": "California",
   "img_url": "!!REPLACE WITH S3 BUCKET!!",
-  "created_at": "02/02/2023"
+  "created_at": "02/02/2023",
+  "user": { 
+     "id": 1,
+     "username": "Henry"
+   },
+  "comment": [
+     {
+     "id": 1,
+     "comment": "nice pic!"
+     }
+   ],
+  "tags": [
+     {     
+     "id": 1,
+     "tag_name": "splendid"
+     }
+   ]
 }
 ```
 
