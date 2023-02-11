@@ -62,7 +62,7 @@ Returns the details of a spot specified by its id.
      "id": 1,
      "username": "Henry"
    },
-  "comment": [
+  "comments": [
      {
      "id": 1,
      "comment": "nice pic!"
