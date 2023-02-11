@@ -27,7 +27,7 @@ Returns all the photos
         "state": "California",
         "country": "United States"
         "img_url": "!!REPLACE WITH S3 BUCKET!!",
-        "created_at": "02/02/2023"
+        "created_At": "02/02/2023"
       }
     ]
   }
