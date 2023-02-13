@@ -7,7 +7,7 @@ Returns all the photos
 - Require Authentication: false
 - Request
   - Method: GET
-  - URL: /api/photos
+  - URL: /api/allPhotos
   - Body: none
 - Successful Response
   - Status Code: 200
@@ -40,7 +40,7 @@ Returns the details of a spot specified by its id.
 - Require Authentication: false
 - Request
   - Method: GET
-  - URL: /api/photos/:photoId
+  - URL: /api/allPhotos/:photoId
   - Body: none
 - Successful Response
   - Status Code: 200
