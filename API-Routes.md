@@ -366,7 +366,7 @@ Create and return a new comment for a photo specified by id.
   - Body:
   ```json
   {
-    "comments": "What an awesome photo!"
+    "comment": "What an awesome photo!"
   }
   ```
 - Successful Response
@@ -427,7 +427,7 @@ Update and return an existing comment.
   - Body:
   ```json
   {
-    "comments": "This photo is super cool."
+    "comment": "This photo is super cool."
   }
   ```
 - Successful Response
