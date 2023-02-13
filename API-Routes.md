@@ -108,7 +108,9 @@ Creates and returns a new photo image
   "title": "DogsAndCats",
   "description": "nice animals",
   "city": "Los Angeles",
-  "state": "California"
+  "state": "California",
+  "country": "USA",
+  "img_url": "supercoolurlhere.com"
 }
 ```
 
@@ -126,6 +128,8 @@ Creates and returns a new photo image
   "description": "nice animals",
   "city": "Los Angeles",
   "state": "California",
+  "country": "USA",
+  "img_url": "supercoolurlhere.com"
   "created_at": "02/02/2023"
 }
 ```
