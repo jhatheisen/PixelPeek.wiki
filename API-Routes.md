@@ -992,3 +992,14 @@ Remove a tag from a photo
     "statusCode": 404
   }
   ```
+* Error response: Tag exists but is not attached to photo
+  - Status Code: 400
+  - Headers:
+    - Content-Type: application/json
+  * Body:
+  ```
+  {
+    "message": "Tag not attatched to photo",
+    "statusCode": 400
+  }
+  ```
