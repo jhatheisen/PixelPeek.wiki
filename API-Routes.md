@@ -771,11 +771,11 @@ Returns all the Tags
     "Tags": [
       {
         "id": 1,
-        "name": "Funny",
+        "tag_name": "Funny",
       },
       {
         "id": 2,
-        "name": "Romantic",
+        "tag_name": "Romantic",
       }
     ]
   }
@@ -801,11 +801,11 @@ Returns all the Tags for one photo
     "Tags": [
       {
         "id": 1,
-        "name": "Funny",
+        "tag_name": "Funny",
       },
       {
         "id": 2,
-        "name": "Romantic",
+        "tag_name": "Romantic",
       }
     ]
   }
@@ -840,7 +840,7 @@ Returns the Tag by the associated Tag Id
   ```
   {
     "id": 1,
-    "name": "Funny",
+    "tag_name": "Funny",
   }
   ```
 
@@ -867,7 +867,7 @@ Creates a new tag
   - Body:
   ```
   {
-    "name": "Stunning",
+    "tag_name": "Stunning",
   }
   ```
 - Successful Response
@@ -878,7 +878,7 @@ Creates a new tag
   ```
   {
     "id": 3,
-    "name": "Stunning",
+    "tag_name": "Stunning",
   }
   ```
 
