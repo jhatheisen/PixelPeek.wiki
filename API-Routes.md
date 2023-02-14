@@ -946,9 +946,9 @@ Adds a tag to a photo
   }
   ```
 
-### - Delete a tag from a photo
+### - Remove a tag from a photo
 
-Deletes a tag from a photo
+Remove a tag from a photo
 
 - Require Authentication: True
 - Require proper authorization: Photo must belong to the current user
@@ -969,7 +969,7 @@ Deletes a tag from a photo
   - Body:
   ```
   {
-    "message": "Tag successfully deleted",
+    "message": "Tag successfully removed",
     "statusCode": 200
   }
   ```
