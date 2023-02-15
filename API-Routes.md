@@ -684,7 +684,7 @@ Add photo(s) to an album by photo id
 
   ```json
   {
-    message: "Couldn't find photo with the specified id"
+    "message": "Couldn't find photo with the specified id"
   }
   ```
 
