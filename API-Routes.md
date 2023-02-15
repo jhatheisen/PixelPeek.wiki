@@ -537,7 +537,6 @@ Returns photos from an album by album Id
   ```json
   {
     "id": 1,
-    "album_id": 1,
     "album_name": "DogsAndCats"
     "photos": [
       {
