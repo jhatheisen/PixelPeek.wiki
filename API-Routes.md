@@ -903,13 +903,8 @@ Adds a tag to a photo
 - Require proper authorization: Photo must belong to the current user
 - Request
   - Method: POST
-  - URL: /api/photos/:photoId/tags
-  - Body:
-  ```
-  {
-    "tagId": 1,
-  }
-  ```
+  - URL: /api/photos/:photoId/tags/:tagId
+  - Body: None
 
 - Successful Response
   - Status Code: 200
