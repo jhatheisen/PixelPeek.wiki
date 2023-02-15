@@ -534,13 +534,25 @@ Returns photos from an album by album Id
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
-    {
-      "id": 1,
-      "album_id": 1,
-      "album_name": "DogsAndCats"
-    }
+    "id": 1,
+    "album_id": 1,
+    "album_name": "DogsAndCats"
+    "photos": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "title": "DogsAndCats",
+        "description": "nice animals",
+        "city": "Los Angeles",
+        "state": "California",
+        "country": "United States"
+        "img_url": "!!REPLACE WITH S3 BUCKET!!",
+        "created_at": "02/02/2023"
+      }
+    ]
+
   }
   ```
 
@@ -556,33 +568,26 @@ Returns photos from an album by album Id
   }
   ```
 
-### - Get all photos from an album
+### - Get all Albums
 
 Returns photos from an album by album Id
 
 - Require Authentication: false
 - Request
   - Method: GET
-  - URL: /api/album/:albumId/photos
+  - URL: /api/album
   - Body: none
 - Successful Response
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
-    "Photos": [
+    "Albums": [
       {
-        "id": 1,
-        "user_id": 1,
-        "title": "DogsAndCats",
-        "description": "nice animals",
-        "city": "Los Angeles",
-        "state": "California",
-        "country": "United States"
-        "img_url": "!!REPLACE WITH S3 BUCKET!!",
-        "created_at": "02/02/2023"
+        "album_name": "DogsAndCats"
+        "id": 1
       }
     ]
   }
@@ -599,7 +604,7 @@ Creates an empty album
   - URL: /api/album
   - Body:
 
-  ```
+  ```json
   {
     "album_name": "DogsAndCats"
   }
@@ -612,7 +617,7 @@ Creates an empty album
     - Content-Type: application/json
   - Body:
 
-  ```
+  ```json
   {
     message: "Successfully Created"
   }
@@ -623,7 +628,7 @@ Creates an empty album
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     "message": "Validation Error",
     "statusCode": 400,
@@ -645,7 +650,7 @@ Add photo(s) to an album by photo id
   - URL: /api/album/:albumId
   - Body:
 
-  ```
+  ```json
   {
     "Photos": [
       {
@@ -665,7 +670,7 @@ Add photo(s) to an album by photo id
     - Content-Type: application/json
   - Body:
 
-  ```
+  ```json
   {
     "message": "Successfully Added
   }
@@ -678,7 +683,7 @@ Add photo(s) to an album by photo id
     - Content-Type: application/json
   - Body:
 
-  ```
+  ```json
   {
     message: "Couldn't find photo with the specified id"
   }
@@ -689,7 +694,7 @@ Add photo(s) to an album by photo id
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     message: "Forbidden"
   }
@@ -707,7 +712,7 @@ Delete an album by id
   - URL: /api/album/:albumId
   - Body: none
 
-  ```
+  ```json
   {
     "album_name": "DogsAndCats"
   }
@@ -720,7 +725,7 @@ Delete an album by id
     - Content-Type: application/json
   - Body:
 
-  ```
+  ```json
   {
     message: "Successfully Deleted"
   }
@@ -733,7 +738,7 @@ Delete an album by id
     - Content-Type: application/json
   - Body:
 
-  ```
+  ```json
   {
     message: "Couldn't find album with the specified id"
   }
@@ -768,7 +773,7 @@ Returns all the Tags
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     "Tags": [
       {
@@ -797,7 +802,7 @@ Returns all the Tags for one photo
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     "PhotoId": 5
     "Tags": [
@@ -817,7 +822,7 @@ Returns all the Tags for one photo
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Photo couldn't be found",
     "statusCode": 404
@@ -839,7 +844,7 @@ Returns the Tag by the associated Tag Id
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     "id": 1,
     "tag_name": "Funny",
@@ -851,7 +856,7 @@ Returns the Tag by the associated Tag Id
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Tag couldn't be found",
     "statusCode": 404
@@ -867,7 +872,7 @@ Creates a new tag
   - Method: POST
   - URL: /api/tags
   - Body:
-  ```
+  ```json
   {
     "tag_name": "Stunning",
   }
@@ -877,7 +882,7 @@ Creates a new tag
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     "id": 3,
     "tag_name": "Stunning",
@@ -889,7 +894,7 @@ Creates a new tag
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "That Tag already exists",
     "statusCode": 400
@@ -911,7 +916,7 @@ Adds a tag to a photo
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     "message": "Tag successfully added",
     "statusCode": 200
@@ -924,7 +929,7 @@ Adds a tag to a photo
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Tag couldn't be found",
     "statusCode": 404
@@ -935,7 +940,7 @@ Adds a tag to a photo
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Tag already attached to photo",
     "statusCode": 500
@@ -947,7 +952,7 @@ Adds a tag to a photo
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Photo couldn't be found",
     "statusCode": 404
@@ -970,7 +975,7 @@ Remove a tag from a photo
   - Headers:
     - Content-Type: application/json
   - Body:
-  ```
+  ```json
   {
     "message": "Tag successfully removed",
     "statusCode": 200
@@ -982,7 +987,7 @@ Remove a tag from a photo
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Tag couldn't be found",
     "statusCode": 404
@@ -994,7 +999,7 @@ Remove a tag from a photo
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Photo couldn't be found",
     "statusCode": 404
@@ -1005,7 +1010,7 @@ Remove a tag from a photo
   - Headers:
     - Content-Type: application/json
   * Body:
-  ```
+  ```json
   {
     "message": "Tag not attatched to photo",
     "statusCode": 400
