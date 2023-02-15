@@ -174,7 +174,8 @@ Updates and returns an existing photo.
   "description": "nice animals",
   "city": "Los Angeles",
   "state": "California",
-  "country": "USA"
+  "country": "USA",
+  "img_url": "newurl.com"
 }
 ```
 
@@ -193,6 +194,7 @@ Updates and returns an existing photo.
   "city": "Los Angeles",
   "state": "California",
   "country": "USA",
+  "img_url": "newurl.com"
   "created_at": "02/02/2023"
 }
 ```
