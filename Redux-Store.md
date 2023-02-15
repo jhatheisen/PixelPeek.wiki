@@ -29,6 +29,10 @@
             country: "USA",
             img_url: "superawesomeurlhere.com",
             user_id: 1,
+            user: {
+                id: 1,
+                username:"Skyscrapers"
+            },
             createdAt: "2023-02-13 09:50:21.708791"
             comments: {
                 1:{
