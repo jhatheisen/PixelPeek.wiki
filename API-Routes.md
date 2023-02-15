@@ -618,7 +618,7 @@ Creates an empty album
 
   ```json
   {
-    message: "Successfully Created"
+    "message": "Successfully Created"
   }
   ```
 
@@ -671,7 +671,7 @@ Add photo(s) to an album by photo id
 
   ```json
   {
-    "message": "Successfully Added
+    "message": "Successfully Added"
   }
   ```
 
@@ -739,7 +739,7 @@ Delete an album by id
 
   ```json
   {
-    message: "Couldn't find album with the specified id"
+    "message": "Couldn't find album with the specified id"
   }
   ```
 
