@@ -653,10 +653,10 @@ Add photo(s) to an album by photo id
   {
     "Photos": [
       {
-        photoId: 1
+        "photoId": 1
       },
       {
-        photoId: 2
+        "photoId": 2
       }
     ]
   }
@@ -695,7 +695,7 @@ Add photo(s) to an album by photo id
   - Body:
   ```json
   {
-    message: "Forbidden"
+    "message": "Forbidden"
   }
   ```
 
@@ -726,7 +726,7 @@ Delete an album by id
 
   ```json
   {
-    message: "Successfully Deleted"
+    "message": "Successfully Deleted"
   }
   ```
 
@@ -750,7 +750,7 @@ Delete an album by id
   - Body:
   ```
   {
-    message: "Forbidden"
+    "message": "Forbidden"
   }
   ```
 
