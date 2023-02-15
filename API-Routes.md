@@ -575,7 +575,7 @@ Returns photos from an album by album Id
 - Require Authentication: false
 - Request
   - Method: GET
-  - URL: /api/album
+  - URL: /api/albums
   - Body: none
 - Successful Response
   - Status Code: 200
@@ -601,7 +601,7 @@ Creates an empty album
 - Request
 
   - Method: POST
-  - URL: /api/album
+  - URL: /api/albums
   - Body:
 
   ```json
@@ -647,7 +647,7 @@ Add photo(s) to an album by photo id
 - Request
 
   - Method: PUT
-  - URL: /api/album/:albumId
+  - URL: /api/albums/:albumId
   - Body:
 
   ```json
@@ -709,7 +709,7 @@ Delete an album by id
 - Request
 
   - Method: DELETE
-  - URL: /api/album/:albumId
+  - URL: /api/albums/:albumId
   - Body: none
 
   ```json
