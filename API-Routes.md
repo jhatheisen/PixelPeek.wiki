@@ -549,7 +549,7 @@ Returns photos from an album by album Id
         "state": "California",
         "country": "United States"
         "img_url": "!!REPLACE WITH S3 BUCKET!!",
-        "created_at": "02/02/2023"
+        "createdAt": "02/02/2023"
       }
     ]
 
