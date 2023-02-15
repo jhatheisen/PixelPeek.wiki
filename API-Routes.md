@@ -930,6 +930,17 @@ Adds a tag to a photo
     "statusCode": 404
   }
   ```
+* Error response: Tag already attached to photo
+  - Status Code: 500
+  - Headers:
+    - Content-Type: application/json
+  * Body:
+  ```
+  {
+    "message": "Tag already attached to photo",
+    "statusCode": 500
+  }
+  ```
 
 * Error response: Couldn't find a Photo with the specified id
   - Status Code: 404
