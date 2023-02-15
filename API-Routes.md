@@ -639,7 +639,7 @@ Creates an empty album
 
 ### - Add photo(s) to album
 
-Add photo(s) to an album by photo id
+Add photo to an album by photo id
 
 - Require Authentication: true
 - Require proper authorization: Current User must be the owner of album and owner of photos
@@ -651,14 +651,7 @@ Add photo(s) to an album by photo id
 
   ```json
   {
-    "Photos": [
-      {
-        "photoId": 1
-      },
-      {
-        "photoId": 2
-      }
-    ]
+    "photoId": 1
   }
   ```
 
