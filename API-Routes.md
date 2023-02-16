@@ -618,7 +618,9 @@ Creates an empty album
 
   ```json
   {
-    "message": "Successfully Created"
+    "id": 1,
+    "album_name": "DogsAndCats"
+    "photos": []
   }
   ```
 
